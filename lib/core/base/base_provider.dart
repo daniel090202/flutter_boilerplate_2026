@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'api_constants.dart';
+import '../../data/providers/remote/api_constants.dart';
 
 abstract class BaseProvider extends GetConnect {
   @override
